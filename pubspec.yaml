@@ -34,6 +34,7 @@ dependencies:
   flutter_countdown_timer: ^4.1.0
   url_launcher: ^6.1.7
   just_audio: ^0.9.33
+  gif_view: ^0.3.0
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
@@ -56,7 +57,13 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
-
+  assets:
+    - assets/images/bunga_kiri.jpg
+    - assets/images/bunga_kanan.jpg
+    - assets/images/bunga_atas.jpg
+    - assets/images/bunga_bawah.jpg
+    - assets/images/background.gif
+    - assets/images/ornamental.png
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
